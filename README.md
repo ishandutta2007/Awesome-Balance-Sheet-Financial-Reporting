@@ -136,14 +136,14 @@ A curated list of the best open-source balance sheet & financial reporting softw
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global cloud financial reporting and FP&A software market is estimated at **$4.6B–$5.7B in 2025**, projected to reach **$6.7B–$8.5B by 2026** (and up to **$15.9B** when including broader financial performance management). The sector is **moderately fragmented**: while legacy ERP/EPM giants (Oracle, SAP, Workday, Microsoft) hold strong concentration at the enterprise top end, the SMB and mid-market segments are **highly fragmented** with specialized cloud-native and Excel-integrated challengers competing on speed, usability, and AI automation.
 
-* [Xero (Financial Position & Management Reports)](https://xero.com) - Cloud accounting platform offering real-time Balance Sheet (Statement of Financial Position), customizable management report packs, multi-currency tracking, and Xero JAX AI insights.
-
-* [Fathom](https://fathomhq.com) - Financial analysis, management reporting, cash-flow forecasting, and multi-entity consolidation platform integrating natively with Xero, QuickBooks, and Excel.
-
-* [Spotlight Reporting](https://spotlightreporting.com) - Cloud reporting, forecasting, and multi-entity consolidation suite built for accountants and CFOs to generate board-ready Balance Sheet and KPI packs.
-
-* [Syft Analytics (Xero)](https://syftanalytics.com) - Financial reporting, consolidation, and business intelligence software transforming accounting data into visual Balance Sheets, benchmarking, and AI financial commentary.
-
-* [Datarails](https://datarails.com) - AI-powered FP&A platform for Excel users automating financial consolidation, Balance Sheet/P&L reporting, variance analysis, and board presentations.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Xero (Financial Position & Management Reports)](https://xero.com) | Cloud accounting platform offering real-time Balance Sheet (Statement of Financial Position), customizable management report packs, multi-currency tracking, and Xero JAX AI insights. | From **$20–$32/mo** (Starter/Early plan, varies by region) | **30-day free trial** with full feature access (no credit card required); no free-forever plan. | **~$8.5B–$13.5B** market cap; **~$1.6B–$1.9B** annual revenue (FY26) |
+| [Datarails](https://datarails.com) | AI-powered FP&A platform for Excel users automating financial consolidation, Balance Sheet/P&L reporting, variance analysis, and board presentations. | From **~$24,000–$30,000/yr** (entry-level annual contract) | **No free plan or self-serve free trial**; requires a guided personalized demo with sales engineering. | **~$550M** valuation (Series C; ~$175M total funding) |
+| [Syft Analytics (Xero)](https://syftanalytics.com) | Financial reporting, consolidation, and business intelligence software transforming accounting data into visual Balance Sheets, benchmarking, and AI financial commentary. | From **$23/mo** per entity (Standard plan) | **Free-forever** Basic plan (unlimited users, dashboards, and graphs); **14-day free trial** on paid plans (no credit card required). | **Up to $70M** acquisition valuation (acquired by Xero in 2024; ~$4.4M pre-acquisition ARR) |
+| [Spotlight Reporting](https://spotlightreporting.com) | Cloud reporting, forecasting, and multi-entity consolidation suite built for accountants and CFOs to generate board-ready Balance Sheet and KPI packs. | From **~$75/mo** for 1 organization (Business plan) | **14-day free trial** with full access (no credit card required); no free-forever plan. | **~$10.7M** estimated ARR (privately held) |
+| [Fathom](https://fathomhq.com) | Financial analysis, management reporting, cash-flow forecasting, and multi-entity consolidation platform integrating natively with Xero, QuickBooks, and Excel. | From **~$50–$59/mo** for 1 company file (Fathom Pro) | **14-day free trial** (no credit card required); no free-forever plan. | Part of **The Access Group** (standalone revenue/valuation not disclosed) |
